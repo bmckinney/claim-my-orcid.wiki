@@ -8,7 +8,7 @@
 
 4. Provide a method/workflow to permit faculty assistants to claim ORCIDs on behalf of their faculty. Effort: large (2-3 weeks, including business review and approval cycles)
 
-5. Provide a database export format that can be delivered to institutional Identity Management staff so that ORCIDs will be stored imported and stored in the proper institutional database (e.g., LDAP, PeopleSoft, etc.). Effort: medium (1 week including consultation with other departments)
+5. Provide a database export format that can be delivered to institutional Identity Management staff so that ORCIDs will be imported and stored in the proper institutional database (e.g., LDAP, PeopleSoft, etc.). Effort: medium (1 week including consultation with other departments)
 
 6. Test using ORCID sandbox credentials. Effort: medium (1-3 days)
 
